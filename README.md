@@ -153,7 +153,7 @@ Python • Typer / FastAPI • PostgreSQL
 </tr>
 </table>
 
-> Pinned repos are the fastest way to evaluate my code. Each README covers architecture, key trade-offs, run instructions, and a demo or recording where applicable. Replace the repo links above with your actual pinned repos.
+> Pinned repos are the fastest way to evaluate my code. Each README covers architecture, key trade-offs, run instructions, and a demo or recording where applicable.
 
 ---
 
