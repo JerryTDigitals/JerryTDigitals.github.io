@@ -1,16 +1,14 @@
 <div align="center">
 
-# Jeremiah Tersor Akaakohol
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Jeremiah%20Tersor%20Akaakohol&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full-Stack%20%2B%20AI%20Engineer%20%C2%B7%20Remote%20(UTC%2B1)&descAlignY=55&descSize=18)
 
-### Full-Stack + AI Engineer — Remote (UTC+1)
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=720&lines=Full-Stack+%2B+AI+Engineer;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+LLM+Integration;Remote+UTC%2B1+%E2%80%94+UK%2FEU+full+overlap%2C+US+East+Coast+mornings;Open+to+full-time+remote+roles+and+long-term+contracts" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=760&lines=Full-Stack+%2B+AI+Engineer;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+LLM+Integration;Remote+UTC%2B1+%E2%80%94+UK%2FEU+full+overlap%2C+US+East+Coast+mornings;Open+to+full-time+remote+roles+and+long-term+contracts" />
 
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-667eea?style=for-the-badge&logo=githubpages&logoColor=white)](https://JerryTDigitals.github.io)
 [![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeremiahterakaa@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/JerryTDigitals?label=Follow&style=for-the-badge&logo=github)](https://github.com/JerryTDigitals)
+[![GitHub](https://img.shields.io/github/followers/JerryTDigitals?label=Follow&style=for-the-badge&logo=github&color=667eea)](https://github.com/JerryTDigitals)
 
 </div>
 
@@ -81,13 +79,49 @@ I work **async-first**: concise PR descriptions, Loom walkthroughs, written stat
 
 ---
 
-## GitHub activity
+## Contribution activity
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=JerryTDigitals&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JerryTDigitals&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20%E2%80%94%20last%2031%20days" alt="Contribution activity graph" />
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JerryTDigitals&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+</div>
+
+---
+
+## GitHub stats
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=JerryTDigitals&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&animate=true" alt="GitHub stats" />
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JerryTDigitals&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=JerryTDigitals&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=JerryTDigitals&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## Contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JerryTDigitals/JerryTDigitals/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JerryTDigitals/JerryTDigitals/output/snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/JerryTDigitals/JerryTDigitals/output/snake.svg" />
+</picture>
 
 </div>
 
@@ -102,3 +136,5 @@ I'm looking for **remote Full-Stack + AI Engineering roles** — full-time or lo
 💻 **GitHub:** https://github.com/JerryTDigitals
 
 *Reply within 4–6 hours, UTC+1.*
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer&animation=fadeIn)
