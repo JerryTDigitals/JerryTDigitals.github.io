@@ -64,9 +64,9 @@ FastAPI pipeline with Pydantic validation, retry-on-drift logic, and a React upl
 
 ### Results
 
-✅ Field-level accuracy on domain test set
-✅ Retry on schema drift
-✅ Cited source fields
+✅ Field-level accuracy on domain test set<br>
+✅ Retry on schema drift<br>
+✅ Cited source fields<br>
 ✅ Dockerized, one-command deploy
 
 **Tech Stack**
@@ -88,9 +88,9 @@ Chunking, embeddings, vector search with reranking, and a FastAPI endpoint that 
 
 ### Results
 
-✅ Vector search with reranking
-✅ Citations to source paragraphs
-✅ Async, streaming-ready API
+✅ Vector search with reranking<br>
+✅ Citations to source paragraphs<br>
+✅ Async, streaming-ready API<br>
 ✅ Evaluated against a baseline
 
 **Tech Stack**
@@ -117,9 +117,9 @@ FastAPI backend with JWT auth and role-based access, PostgreSQL schema, responsi
 
 ### Results
 
-✅ Auth + RBAC
-✅ REST API with tests
-✅ Responsive React UI
+✅ Auth + RBAC<br>
+✅ REST API with tests<br>
+✅ Responsive React UI<br>
 ✅ Docker Compose deploy
 
 **Tech Stack**
@@ -141,8 +141,8 @@ A small CLI / FastAPI dashboard that turns a manual CSV → JSON → DB pipeline
 
 ### Results
 
-✅ Eliminates manual work
-✅ Repeatable, documented
+✅ Eliminates manual work<br>
+✅ Repeatable, documented<br>
 ✅ Scriptable in CI
 
 **Tech Stack**
@@ -153,7 +153,7 @@ Python • Typer / FastAPI • PostgreSQL
 </tr>
 </table>
 
-> Pinned repos are the fastest way to evaluate my code. Each README covers architecture, key trade-offs, run instructions, and a demo or recording where applicable.
+> Pinned repos are the fastest way to evaluate my code. Each README covers architecture, key trade-offs, run instructions, and a demo or recording where applicable. Replace the repo links above with your actual pinned repos.
 
 ---
 
